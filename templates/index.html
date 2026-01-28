@@ -3,6 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <title>Django Topic Explorer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .search-container {
+            margin-bottom: 20px;
+        }
+
+        .search-container form {
+            display: flex;
+            gap: 5px;
+            align-items: center;
+        }
+
+        input[type="text"] {
+            padding: 5px 8px;
+            font-size: 13px;
+            border: 1px solid #999;
+            width: 200px;
+        }
+
+        button {
+            padding: 5px 12px;
+            font-size: 13px;
+            background-color: #f0f0f0;
+            border: 1px solid #999;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e0e0e0;
+        }
+
+        .result-box {
+            border: 2px solid #333;
+            padding: 20px;
+            margin: 30px 0;
+            background-color: #fff;
+        }
+
+        .result-box h2 {
+            color: #c9302c;
+            font-size: 20px;
+            margin: 0 0 15px 0;
+            font-weight: normal;
+        }
+
+        .topics-list {
+            margin-top: 20px;
+        }
+
+    </style>
 </head>
 <body>
 <h1>Django Topic Explorer</h1>
