@@ -2,9 +2,39 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Django Topic Explorer</title>
 </head>
 <body>
+<h1>Django Topic Explorer</h1>
 
+    <div class="search-container">
+        <form method="GET" action="">
+            <input type="text" name="q" placeholder="Enter topic (e.g. Views)"
+                   value="{{ search_query }}">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    {% if search_query %}
+        <div class="result-box">
+            <h2>Result for: {{ search_query }}</h2>
+            {% if filtered_topics %}
+                {% for topic in filtered_topics %}
+                    <p>{{ topic.description }}</p>
+                {% endfor %}
+            {% else %}
+                <p>No topics found matching "{{ search_query }}"</p>
+            {% endif %}
+        </div>
+    {% endif %}
+
+    <div class="topics-list">
+        <h3>Available Topics to Explore:</h3>
+        <ul>
+            {% for topic in all_topics %}
+                <li>{{ topic.topic }}</li>
+            {% endfor %}
+        </ul>
+    </div>
 </body>
 </html>
